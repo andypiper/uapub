@@ -1,0 +1,23 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig
+sdkconfig.old
+*.pyc
+.cache
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Dependencies
+dependencies/
+managed_components/
+
+# Local configuration (if using environment-specific configs)
+main/config_local.h
